@@ -5,9 +5,9 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- PUT A TITLE IN HERE -->
-    <title>This is the demo</title>
+    <title>Cozy Room: My Room Essentials</title>
     <!-- PUT A DESCRIPTION IN HERE -->
-    <meta name="description" content="describe content of the page here...." />
+    <meta name="description" content="Take a three-question quiz to find your bedroom style and furniture essential" />
     <!-- LINK TO NORMALIZE (FOR CONSISTENCY) -->
     <link rel="stylesheet" href="styles/normalize.css" />
     <!-- LINK TO ANY FRAMEWORK STYLES HERE-->
@@ -20,7 +20,56 @@
   </head>
   <body>
     <!-- YOUR HTML GOES HERE -->
+<header class="site-header">
+  <a href="index.html" class="logo">Cozy Room</a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="quiz-vibe.html" class="button">Get Started</a></li>
+    </ul>
+  </nav>
+</header>
 
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Cozy Room: My Room Essentials</h1>
+      <p>Discover your bedroom style in three simple questions and explore affordable furniture essentials.</p>
+      <a href="quiz-vibe.html" class="button">Get Started</a>
+    </div>
+    <img src="images/hero-room.webp" alt="A cozy bedroom with a wooden bed and warm lighting" width="600" height="400">
+  </section>
+
+  <section class="steps">
+    <h2>Find your room style in 1, 2, 3</h2>
+    <ol>
+      <li>
+        <h3>Discover Your Style</h3>
+        <p>Answer three quick questions about your preferences.</p>
+      </li>
+      <li>
+        <h3>Explore Your Room</h3>
+        <p>See a bedroom designed around your personal style.</p>
+      </li>
+      <li>
+        <h3>Find Your Essentials</h3>
+        <p>Browse affordable furniture picks for every part of your room.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="demo">
+    <h2>Get your own vibe</h2>
+    <img src="images/demo.webp" alt="Short demo of the quiz and the personalized room" width="1040" height="325">
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2026 Cozy Room</p>
+  <p>Crafted with Care</p>
+</footer>
     <!-- YOUR EXTERNAL PLUG-IN MAY ASK YOU TO PUT A SCRIPT TAG HERE. -->
   </body>
 </html>
