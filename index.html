@@ -21,54 +21,52 @@
   <body>
     <!-- YOUR HTML GOES HERE -->
 <header class="site-header">
-  <a href="index.html" class="logo">Cozy Room</a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-  <nav id="site-nav" aria-label="Main">
-    <ul>
-      <li><a href="index.html" aria-current="page">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="quiz-vibe.html" class="button">Get Started</a></li>
-    </ul>
-  </nav>
+  <div class="header-inner">
+    <button class="menu-button" id="menu-button" type="button" aria-label="Menu">☰</button>
+    <a href="index.html" class="logo">Cozy Room</a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="quiz-vibe.html" class="button">Get Started</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
 
 <main>
   <section class="hero">
     <div class="hero-text">
-      <h1>Cozy Room: My Room Essentials</h1>
+            <h1>Cozy Room:<br>My Room Essentials</h1>
       <p>Discover your bedroom style in three simple questions and explore affordable furniture essentials.</p>
       <a href="quiz-vibe.html" class="button">Get Started</a>
     </div>
-    <img src="images/hero-room.webp" alt="A cozy bedroom with a wooden bed and warm lighting" width="600" height="400">
+       <img class="hero-image" src="images/room.png" alt="An empty bedroom with a window and a wooden floor">
   </section>
 
-  <section class="steps">
+    <section class="steps-section">
     <h2>Find your room style in 1, 2, 3</h2>
-    <ol>
-      <li>
-        <h3>Discover Your Style</h3>
+       <ul class="step-list">
+      <li class="step-card">
+        <h3>1. Discover Your Style</h3>
         <p>Answer three quick questions about your preferences.</p>
       </li>
-      <li>
-        <h3>Explore Your Room</h3>
+            <li class="step-card">
+        <h3>2. Explore Your Room</h3>
         <p>See a bedroom designed around your personal style.</p>
       </li>
-      <li>
-        <h3>Find Your Essentials</h3>
+            <li class="step-card"></li>
+        <h3>3. Find Your Essentials</h3>
         <p>Browse affordable furniture picks for every part of your room.</p>
       </li>
-    </ol>
+    </ul>
   </section>
-
-  <section class="demo">
-    <h2>Get your own vibe</h2>
-    <img src="images/demo.webp" alt="Short demo of the quiz and the personalized room" width="1040" height="325">
-  </section>
-</main>
 
 <footer class="site-footer">
-  <p>&copy; 2026 Cozy Room</p>
-  <p>Crafted with Care</p>
+    <div class="footer-inner">
+    <p>&copy; 2026 Cozy Room</p>
+    <p>Crafted with Care</p>
+  </div>
 </footer>
     <!-- YOUR EXTERNAL PLUG-IN MAY ASK YOU TO PUT A SCRIPT TAG HERE. -->
   </body>
