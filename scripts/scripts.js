@@ -87,18 +87,19 @@ function moveCompare() {
 const roomSlides = document.querySelectorAll(".room-slide");
 const roomCaption = document.getElementById("room-caption");
 const roomNames = ["Minimalist Light", "Natural Wood", "Vintage", "Dark and Bold", "Preppy Soft"];
-let currentRoom = 0;
+let myRoom = 0;
 
 if (roomSlides.length > 0) {
   setInterval(showNextRoom, 3000);
 }
 
 function showNextRoom() {
-  roomSlides[currentRoom].classList.remove("is-active");
-  currentRoom = currentRoom + 1;
-  if (currentRoom === roomSlides.length) {
-    currentRoom = 0;
+  if (roomCaption) {
+    roomCaption.textContent = roomNames[myRoom];
   }
-  roomSlides[currentRoom].classList.add("is-active");
-  roomCaption.textContent = roomNames[currentRoom];
+  myRoom = myRoom + 1;
+    {
+    myRoom = 0;
+  }
+  roomSlides[myRoom].classList.add("is-active");
 }

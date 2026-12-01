@@ -682,8 +682,98 @@ padding: 0;
   }
 }
 
+#room-image {
+  display: block;
+  inline-size: 100%;
+  max-inline-size: 48rem;
+  block-size: auto;
+  margin: 0 auto 2rem auto;
+    border-radius: 0.75rem;
+}
+
+.retake-button {
+  margin-top: 2rem;
+}
 
 
 
 
+.furniture-button {
+  aspect-ratio: auto;
+  height: auto;
+  min-height: 0;
+  padding: 1rem;
+  font-size: 1rem;
+}
 
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal {
+  background: #FDFCFA;
+  padding: 2rem;
+  border-radius: 1rem;
+  max-width: 28rem;
+  width: 90%;
+}
+
+.modal-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.retake-button {
+  display: block;
+  width: fit-content;
+  margin: 2rem auto;
+}
+
+.modal-image {
+  width: 100%;
+  height: 16rem;
+  object-fit: contain;
+  margin: 1rem 0;
+}
+
+.modal {
+  min-height: 34rem;
+}
+
+#your-style {
+  font-size: 0.875rem;
+  color: #6B5E52;
+  text-transform: capitalize;
+}
+
+#your-style a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#your-style a:hover {
+  text-decoration: underline;
+}
+
+
+.compare-top {
+  block-size: 100%;
+  object-fit: cover;
+}
+
+
+
+
+.compare-image {
+  border-radius: 0.75rem;
+}
