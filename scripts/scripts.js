@@ -1,20 +1,3 @@
-const menuButton = document.getElementById("menu-button");
-  const siteNav = document.getElementById("site-nav");
-let menuIsOpen = false;
-menuButton.addEventListener("click", toggleMenu);
-
-function toggleMenu() {
-    if (menuIsOpen === false) {
-    siteNav.style.display = "block";
-      menuButton.textContent = "✕";
-    menuIsOpen = true;
-  } else {
-  siteNav.style.display = "none";
-    menuButton.textContent = "☰";
-        menuIsOpen = false;
-  }
-  }
-
 
 const radios = document.querySelectorAll("input[type=radio]");
 const cards =document.querySelectorAll(".option-card");
@@ -99,3 +82,106 @@ function showNextRoom() {
     roomCaption.textContent = roomNames[myRoom];
   }
 }
+
+
+const hotspots = document.querySelectorAll(".hotspot");
+const hotspotDots = document.querySelectorAll(".hotspot-dot");
+
+for (let i = 0; i < hotspotDots.length; i++) {
+  hotspotDots[i].addEventListener("click", function (event) {
+    event.stopPropagation();
+    const wasOpen = hotspots[i].classList.contains("is-open");
+    closeAllCards();
+    if (wasOpen === false) {
+      hotspots[i].classList.add("is-open");
+    }
+  });
+}
+
+document.addEventListener("click", function (event) {
+  if (event.target.closest(".hotspot-card") === null) {
+    closeAllCards();
+  }
+});
+
+function closeAllCards() {
+  for (let i = 0; i < hotspots.length; i++) {
+    hotspots[i].classList.remove("is-open");
+  }
+}
+const spots = document.querySelectorAll(".spot");
+spots.forEach(function (spot) {
+    spot.querySelector(".spot-dot").addEventListener("click", function (event) {
+  event.stopPropagation();
+      const wasOpen =spot.classList.contains("is-open");
+    spots.forEach(function (other) { other.classList.remove("is-open"); });
+  if (!wasOpen) {
+        spot.classList.add("is-open");
+    }
+    });
+});
+
+
+document.addEventListener("click", function() {
+spots.forEach(function (spot) { spot.classList.remove("is-open"); });
+  });
+
+  const compareRooms = [
+    { src: "images/furniture/minimalist_neutral_room.png", name: "Minimalist Neutral" },
+  { src: "images/furniture/preppy_earthy_room.png", name: "Preppy Earthy" },
+{ src: "images/furniture/vintage_earthy_room.png", name: "Vintage Earthy" },
+      { src: "images/furniture/minimalist_bold_room.png", name: "Minimalist Bold" },
+  { src: "images/furniture/preppy_pastel_room.png", name: "Preppy Pastel" }
+  ];
+const compareCaption = document.getElementById("compare-caption");
+  let compareIndex = 0;
+let roomWasShown =false;
+if (compareSlider) {
+    compareSlider.value = 0;
+  moveCompare();
+      showCompareCaption();
+  compareSlider.addEventListener("input", checkNextRoom);
+}
+
+
+function checkNextRoom() {
+const value = Number(compareSlider.value);
+    if (value >= 95) {
+  roomWasShown = true;
+    }
+  if (value <= 5 && roomWasShown === true) {
+      compareIndex = compareIndex+1;
+    if (compareIndex === compareRooms.length) {
+    compareIndex = 0;
+      }
+  compareTop.src = compareRooms[compareIndex].src;
+        roomWasShown = false;
+    showCompareCaption();
+  }
+  }
+function showCompareCaption() {
+    compareCaption.textContent = "Room " + (compareIndex + 1) + " of " + compareRooms.length + ": " + compareRooms[compareIndex].name;
+}
+
+
+const menuButton = document.getElementById("menu-button");
+const siteNav = document.getElementById("site-nav");
+const menuBackdrop = document.getElementById("menu-backdrop");
+
+function closeMenu() {
+  siteNav.classList.remove("is-open");
+  menuBackdrop.classList.remove("is-open");
+  menuButton.textContent = "☰";
+}
+
+menuButton.addEventListener("click", function () {
+  if (siteNav.classList.contains("is-open")) {
+    closeMenu();
+  } else {
+    siteNav.classList.add("is-open");
+    menuBackdrop.classList.add("is-open");
+    menuButton.textContent = "✕";
+  }
+});
+
+menuBackdrop.addEventListener("click", closeMenu);

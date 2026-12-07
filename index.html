@@ -33,66 +33,120 @@
     </nav>
   </div>
 </header>
-
+<div class="menu-backdrop" id="menu-backdrop"></div>
 <main>
-  <section class="hero">
-  <h1>Cozy Room:<br>My Room Essentials</h1>
-    <div class="compare">
-      <img class="compare-image" src="images/empty_room.png" alt="An empty bedroom with a window and a wooden floor">
-      <img class="compare-image compare-top" id="compare-top" src="images/furniture/minimalist_neutral_room.png" alt="The same bedroom decorated with furniture">
-      <div class="compare-line" id="compare-line"><span class="compare-handle">‹ ›</span></div>
-      <input class="compare-slider" id="compare-slider" type="range" min="0" max="100" value="50" aria-label="Compare the empty room and the decorated room">
-    </div> 
-   </section>
-
-    <section class="steps-section">
-    <h2>Find your room style in 1, 2, 3</h2>
-      <ul class="step-list">
-  <li class="step-card">
-    <div class="step-top">
-      <span class="step-number">1</span>
-      <div>
-        <h3>Discover your style</h3>
-        <p>Click through 3 picture questions about your style and favorite colors.</p>
-      </div>
-    </div>
-    <div class="step-image step-image-1"></div>
-  </li>
-  <li class="step-card">
-    <div class="step-top">
-      <span class="step-number">2</span>
-      <div>
-        <h3>See your room</h3>
-        <p>Your style and color pick 1 of 12 rooms.</p>
-      </div>
-    </div>
-    <div class="step-image step-image-2"></div>
-  </li>
-  <li class="step-card">
-    <div class="step-top">
-      <span class="step-number">3</span>
-      <div>
-        <h3>Get your essentials</h3>
-        <p>See the bed, desk, chair and lamp that come with your room.</p>
-      </div>
-    </div>
-    <div class="step-image step-image-3"></div>
-  </li>
-</ul>
-  </section>
+  <section class="hero-scene">
+      <div class="hero-copy">
+    <p class="hero-eyebrow">Room style quiz</p>
+        <h1 class="hero-title">Find your cozy room style</h1>
+      <p class="hero-lead">Answer 3 quick picture questions and get a bedroom, plus the bed, desk, chair and lamp that go with it. It takes under a minute.</p>
+    <a class="hero-cue" href="#how-it-works">See how it works &darr;</a>
   
-  <section class="rooms-section">
-    <h2>Get your own vibe</h2>
-    <div class="room-slides">
-      <img class="room-slide is-active" src="images/furniture/minimalist_neutral_room.png" alt="A minimalist bedroom with a light gray bed and a beige sofa">
-      <img class="room-slide" src="images/furniture/preppy_earthy_room.png" alt="A bedroom with a wooden desk, a rattan chair and a brown sofa">
-      <img class="room-slide" src="images/furniture/vintage_earthy_room.png" alt="A vintage bedroom with a spindle bed and a red sofa">
-      <img class="room-slide" src="images/furniture/minimalist_bold_room.png" alt="A bedroom with a black metal bed and navy furniture">
-      <img class="room-slide" src="images/furniture/preppy_pastel_room.png" alt="A bedroom with a striped bed, pink bedding and a green sofa">
+  </div>
+    <div class="hero-room" role="img" aria-label="A cozy bedroom with a white bed, a bamboo desk, a gray-turquoise chair and two lamps">
+    <div class="spot" style="left: 59%; top: 55%;">
+        <button class="spot-dot" type="button" aria-label="KLEPPSTAD bed frame, $199"></button>
+      <div class="spot-card">
+            <span class="spot-name">KLEPPSTAD bed frame</span>
+        <span class="spot-price">$199</span>
+          <a class="spot-link" href="https://www.ikea.com/us/en/p/kleppstad-bed-frame-white-vissle-beige-00492682/" target="_blank" rel="noopener">View at IKEA</a>
+          </div>
+      </div>
+
+        <div class="spot" style="left: 18%; top: 58%;">
+      <button class="spot-dot" type="button" aria-label="BETESHÄST desk, $249.99"></button>
+        <div class="spot-card">
+        <span class="spot-name">BETESHÄST desk</span>
+            <span class="spot-price">$249.99</span>
+          <a class="spot-link" href="https://www.ikea.com/us/en/p/beteshaest-desk-light-bamboo-80619804/" target="_blank" rel="noopener">View at IKEA</a>
+      </div>
+        </div>
+    <div class="spot" style="left: 27%; top: 65%;">
+          <button class="spot-dot" type="button" aria-label="GRÖNSTA chair, $80"></button>
+      <div class="spot-card">
+          <span class="spot-name">GRÖNSTA chair</span>
+        <span class="spot-price">$80</span>
+<a class="spot-link" href="https://www.ikea.com/us/en/p/groensta-chair-indoor-outdoor-gray-turquoise-70554577/" target="_blank" rel="noopener">View at IKEA</a>
+        </div>
     </div>
-    <p class="room-caption" id="room-caption">Minimalist Light</p>
+
+
+      <div class="spot spot-left" style="left: 86%; top: 55%;">
+        <button class="spot-dot" type="button" aria-label="FADO table lamp, $29.99"></button>
+          <div class="spot-card">
+        <span class="spot-name">FADO table lamp</span>
+            <span class="spot-price">$29.99</span>
+          <a class="spot-link" href="https://www.ikea.com/us/en/p/fado-table-lamp-pink-glass-00592634/" target="_blank" rel="noopener">View at IKEA</a>
+            </div>
+      </div>
+        <div class="spot" style="left: 30%; top: 45%;">
+      <button class="spot-dot" type="button" aria-label="MISTERHULT table lamp, $39.99"></button>
+          <div class="spot-card">
+            <span class="spot-name">MISTERHULT table lamp</span>
+        <span class="spot-price">$39.99</span>
+          <a class="spot-link" href="https://www.ikea.com/us/en/p/misterhult-table-lamp-bamboo-handmade-90437634/" target="_blank" rel="noopener">View at IKEA</a>
+      </div>
+        </div>
+    </div>
+  </section>
+
+
+
+
+   <section class="steps-section" id="how-it-works">
+      <h2>Find your room style in 1, 2, 3</h2>
+    <ul class="step-list">
+    <li class="step-card">
+        <div class="step-top">
+            <span class="step-number">1</span>
+          <div>
+          <h3>Discover your style</h3>
+            <p>Click through 3 picture questions about your style and favorite colors.</p>
+            </div>
+        </div>
+      <div class="step-image step-image-1"></div>
+      </li>
+        <li class="step-card">
+        <div class="step-top">
+          <span class="step-number">2</span>
+        <div>
+            <h3>See your room</h3>
+              <p>Your style and color pick 1 of 12 rooms.</p>
+          </div>
+      </div>
+        <div class="step-image step-image-2"></div>
+    </li>
+
+      <li class="step-card">
+      <div class="step-top">
+          <span class="step-number">3</span>
+          <div>
+              <h3>Get your essentials</h3>
+          <p>See the bed, desk, chair and lamp that come with your room.</p>
+          </div>
+          </div>
+        <div class="step-image step-image-3"></div>
+      </li>
+  </ul>
+    </section>
+
+  <section class="compare-section">
+  <h2>Watch the room come together</h2>
+      <div class="compare">
+      <img class="compare-image" src="images/empty_room.png" alt="An empty bedroom with a window and a wooden floor">
+    <img class="compare-image compare-top" id="compare-top" src="images/furniture/minimalist_neutral_room.png" alt="The same bedroom decorated with furniture">
+        <div class="compare-line" id="compare-line"><span class="compare-handle">&lt; &gt;</span></div>
+      <input class="compare-slider" id="compare-slider" type="range" min="0" max="100" value="50" aria-label="Compare the empty room and the decorated room">
+  </div>
+    <p class="compare-caption" id="compare-caption">Room 1 of 5: Minimalist Neutral</p>
+    <p class="hero-hint">Drag right to fill the room, drag back left to empty it and get the next one</p>  </section>
+    <section class="closing-band">
+    <h2>Ready to find your cozy room?</h2>
+  <p>Three quick questions. One room made for you.</p>
+      <a class="button" href="quiz-vibe.html">Start the quiz</a>
   </section>
 </main>
+
 
 <footer class="site-footer">
     <div class="footer-inner">
