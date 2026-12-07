@@ -777,3 +777,33 @@ padding: 0;
 .compare-image {
   border-radius: 0.75rem;
 }
+
+
+.step-card { display: flex; flex-direction: column; padding: 1.5rem; background: #FDFCFA; border: 1px solid #E6E2DC; border-radius: 1rem; }
+.step-top { display: flex; align-items: flex-start; gap: 0.875rem; }
+.step-number { flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 2.25rem; height: 2.25rem; margin-top: 1.5rem; background: #F1ECE6; border-radius: 50%; font-size: 0.875rem; font-weight: 500; color: #9C3B2E; }
+.step-card h3 { margin: 0 0 0.5rem 0; font-size: 1.125rem; line-height: 1.5rem; font-weight: 700; }
+.step-card p { margin: 0; font-size: 0.875rem; line-height: 1.25rem; color: #5A4E41; }
+.step-image { width: 100%; max-width: 13rem; aspect-ratio: 3 / 2; margin: 1.5rem auto 0 auto; background-size: contain; background-repeat: no-repeat; background-position: center; transition: transform 0.3s ease; }
+.step-image-1 { background-image: url("../images/quiz/art.png"); }
+.step-image-2 { background-image: url("../images/quiz/art (1).png"); }
+.step-image-3 { background-image: url("../images/quiz/art (2).png"); }
+.step-card:hover .step-image { transform: translateY(-6px) rotate(-1.5deg) scale(1.03); }
+
+
+.room .furniture-list { display: flex; flex-direction: column; gap: 0.75rem; max-width: 40rem; margin: 1.5rem auto; padding: 0; list-style: none; }
+.room .furniture-list li { flex: none; width: 100%; }
+.room .furniture-button { display: flex; align-items: center; gap: 1rem; width: 100%; height: auto; min-height: 0; padding: 0.75rem; text-align: left; font-size: 1rem; line-height: 1.4; border-radius: 1rem; cursor: pointer; transition: transform 0.2s; }
+.room .furniture-button:hover { transform: translateY(-2px); }
+.furniture-thumb { display: block; flex-shrink: 0; width: 5rem; height: 5rem; background-color: #F4F1EC; background-size: contain; background-repeat: no-repeat; background-position: center; border-radius: 0.75rem; }
+.furniture-text { display: flex; flex-direction: column; gap: 0.125rem; }
+.furniture-text strong { font-weight: 700; }
+.furniture-text span { font-weight: 400; color: #5A4E41; }
+
+@media (min-width: 900px) {
+  .room { display: grid; grid-template-columns: 3fr 2fr; column-gap: 3rem; align-items: start; }
+  .room h1, #your-style, .room-image-box, .retake-button { grid-column: 1; }
+  .room .furniture-list { grid-column: 2; grid-row: 1 / span 4; max-width: none; margin: 0; }
+  .retake-button { justify-self: start; }
+  .furniture-thumb { width: 4rem; height: 4rem; }
+}
