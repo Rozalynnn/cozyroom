@@ -59,8 +59,7 @@ minimalist_bold_bed: { name: "STJÄRNÖ bed frame", caption: "A dark anthracite 
   vintage_neutral_chair: { name: "NORDVIKEN chair", caption: "A white spindle-back chair, like a farmhouse kitchen. $65.", store: "Shop at IKEA", link: "https://www.ikea.com/us/en/p/nordviken-chair-white-00369111/" },
 vintage_neutral_lamp: { name: "STOCKHOLM 2025 table lamp", caption: "A tall lamp with a fabric shade and brass base. $109.99.", store: "Shop at IKEA", link: "https://www.ikea.com/us/en/p/stockholm-2025-table-lamp-white-textile-brass-plated-80585936/" },
    vintage_pastel_bed: { name: "MINNEN bed frame", caption: "A light pink metal frame with a retro feel. $119.99.", store: "Shop at IKEA", link: "https://www.ikea.com/us/en/p/minnen-extendable-bed-frame-light-pink-60503395/" },
-vintage_pastel_desk: { name: "TMS Vera mid-century desk", caption: "Mint green with two drawers, very retro.", store: "Shop at Walmart", link: "https://www.walmart.com/ip/693138215" },
-vintage_pastel_chair: { name: "PINNTORP chair", caption: "A blue-stained wood chair with a classic shape. $40.", store: "Shop at IKEA", link: "https://www.ikea.com/us/en/p/pinntorp-chair-blue-stained-pine-30635175/" },
+vintage_pastel_desk: { name: "TMS Vera mid-century desk", caption: "Mint green with two drawers, very retro. $149.99.", store: "Shop at Walmart", link: "https://www.walmart.com/ip/693138215" },vintage_pastel_chair: { name: "PINNTORP chair", caption: "A blue-stained wood chair with a classic shape. $40.", store: "Shop at IKEA", link: "https://www.ikea.com/us/en/p/pinntorp-chair-blue-stained-pine-30635175/" },
   vintage_pastel_lamp: { name: "IKEA PS 2026 portable lamp", caption: "Green and light pink, a cute bedside light. $49.99.", store: "Shop at IKEA", link: "https://www.ikea.com/us/en/p/ikea-ps-2026-led-portable-lamp-battery-operated-dimmable-green-light-pink-70608561/" },
 vintage_earthy_bed: { name: "TARVA bed frame", caption: "Solid pine that gets warmer with age. $199.", store: "Shop at IKEA", link: "https://www.ikea.com/us/en/p/tarva-bed-frame-pine-luroey-s29007794/" },
   vintage_earthy_desk: { name: "TONSTAD desk", caption: "Brown oak veneer with a timeless look. $299.99.", store: "Shop at IKEA", link: "https://www.ikea.com/us/en/p/tonstad-desk-brown-stained-oak-veneer-20538207/" },
@@ -95,7 +94,14 @@ for (let i = 0; i < furnitureButtons.length; i++) {
      openModal(i);
       });
  }
-
+let total = 0;
+for (let i = 0; i < keys.length; i++) {
+  total += parseFloat(furniture[keys[i]].caption.match(/\$([0-9.]+)/)[1]);
+}
+const budgetEl = document.getElementById("room-budget");
+if (budgetEl) {
+  budgetEl.textContent = "Total: $" + total.toFixed(2);
+}
 function openModal(index) {
     const item =furniture[keys[index]];
       document.getElementById("modal-title").textContent = labels[index] + ": " + item.name;

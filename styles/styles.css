@@ -803,7 +803,7 @@ padding: 0;
 @media (min-width: 900px) {
   .room { display: grid; grid-template-columns: 3fr 2fr; column-gap: 3rem; align-items: start; }
   .room h1, #your-style, .room-image-box, .retake-button { grid-column: 1; }
-  .room .furniture-list { grid-column: 2; grid-row: 1 / span 4; max-width: none; margin: 0; }
+  .room .furniture-list { grid-column: 2; max-width: none; margin: 0; }   #room-budget { grid-column: 2; }
   .retake-button { justify-self: start; }
   .furniture-thumb { width: 4rem; height: 4rem; }
 }
@@ -1734,4 +1734,13 @@ line-height: 1.4;
         width: 2.5rem;
   border-top: 2px dashed #C9C0B6;
   }
+}
+#room-budget {
+  display: block;
+  margin-top: 0.75rem;
+  padding: 0.5rem 1rem;
+  background: #FBF7F0;
+  border: 1px solid #E2D6C4;
+  border-radius: 1.25rem;
+  font-weight: 700;
 }
