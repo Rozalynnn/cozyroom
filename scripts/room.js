@@ -79,8 +79,7 @@ const keys = [];
 for (let i = 0; i<items.length; i++) {
   keys.push(vibe+"_"+color+"_"+items[i]);
 }
-keys.push(bonusVibe[vibe] + "_" + color + "_lamp");
-const labels = ["Bed", "Desk", "Chair", "Lamp", "Decor"];
+const labels = ["Bed", "Desk", "Chair", "Lamp"];
 
 
 const roomImg = document.getElementById("room-image");
